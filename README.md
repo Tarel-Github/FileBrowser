@@ -2,6 +2,8 @@
 
 Windows 11용 파일 탐색기입니다. 많은 파일이 든 폴더도 빠르게 열고, 문서와 도면을 다른 프로그램 없이 미리 봅니다.
 
+*A fast file explorer for Windows 11 with tabs, split view and built-in previews of documents and drawings. The app is available in English and seven other languages: [download the setup](https://github.com/Tarel-Github/FileBrowser/releases/latest/download/FileBrowser-Setup.exe). Feedback in English is welcome in [Issues](https://github.com/Tarel-Github/FileBrowser/issues).*
+
 ## 받기
 
 **[FileBrowser-Setup.exe 받기](https://github.com/Tarel-Github/FileBrowser/releases/latest/download/FileBrowser-Setup.exe)** (Windows 10·11, 64비트)
@@ -15,9 +17,11 @@ Windows 11용 파일 탐색기입니다. 많은 파일이 든 폴더도 빠르�
 - 탭과 2분할·4분할, 목록에서 하위 폴더 펼치기, 이름 필터
 - 폴더 내용이 바뀌면 목록에 저절로 반영
 - PDF, 이미지, 텍스트, Word·Excel·PowerPoint, DWG·DXF·STL, SOLIDWORKS 파일에 저장된 그림 미리보기
+- 속성 창에서 사진, 문서, 음악, 영상, 프로그램, SOLIDWORKS·DWG 파일의 메타데이터 보기
 - ZIP으로 압축하기와 풀기, Windows 휴지통 보기와 복원
 - 다른 프로그램이 여는 폴더와 `Win+E`를 Windows 탐색기 대신 이 앱으로 열기(**설정 → 탐색**에서 켜기)
 - 밝은 화면·어두운 화면, 색상 테마, 글자 크기
+- 한국어, English, 日本語, 简体中文, 繁體中文, Deutsch, Français, Español
 - SOLIDWORKS PDM 볼트 탐색(선택 설치, PDM 클라이언트가 있는 PC)
 
 ## 업데이트
