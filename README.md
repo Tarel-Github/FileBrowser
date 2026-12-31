@@ -23,6 +23,7 @@ Windows 11용 파일 탐색기입니다. 많은 파일이 든 폴더도 빠르�
 - 다른 프로그램이 여는 폴더와 `Win+E`를 Windows 탐색기 대신 이 앱으로 열기(**설정 → 탐색**에서 켜기)
 - 밝은 화면·어두운 화면, 색상 테마, 글자 크기
 - 한국어, English, 日本語, 简体中文, 繁體中文, Deutsch, Français, Español
+- 파트·어셈블리·도면 우클릭 메뉴의 SOLIDWORKS 명령(선택 설치, SOLIDWORKS가 있는 PC)
 - SOLIDWORKS PDM 볼트 탐색(선택 설치, PDM 클라이언트가 있는 PC)
 
 ## 업데이트
